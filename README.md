@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/rohansharma-code/LEETCODE/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/rohansharma-code/LEETCODE/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/rohansharma-code/LEETCODE/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/rohansharma-code/LEETCODE/tree/master/0051-n-queens) |
 ## Recursion
 |  |
 | ------- |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/rohansharma-code/LEETCODE/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/rohansharma-code/LEETCODE/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/rohansharma-code/LEETCODE/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/rohansharma-code/LEETCODE/tree/master/0051-n-queens) |
 ## String Matching
 |  |
 | ------- |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/rohansharma-code/LEETCODE/tree/master/0037-sudoku-solver) |
+| [0051-n-queens](https://github.com/rohansharma-code/LEETCODE/tree/master/0051-n-queens) |
 ## Dancing Links
 |  |
 | ------- |
