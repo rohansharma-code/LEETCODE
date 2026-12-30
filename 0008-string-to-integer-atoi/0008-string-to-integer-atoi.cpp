@@ -1,4 +1,3 @@
-
 class Solution {
 public:
     int myAtoi(string s) {
@@ -6,7 +5,7 @@ public:
         int i = 0;
         int n = s.length();
 
-        // Step 1: Ignore leading spaces
+        // Step 1: Skip leading spaces
         while (i < n && s[i] == ' ') {
             i++;
         }
@@ -14,11 +13,10 @@ public:
         // Step 2: Check sign
         int sign = 1;
 
-        if (i < n && s[i] == '-') {
-            sign = -1;
-            i++;
-        }
-        else if (i < n && s[i] == '+') {
+        if (i < n && (s[i] == '+' || s[i] == '-')) {
+            if (s[i] == '-') {
+                sign = -1;
+            }
             i++;
         }
 
@@ -29,21 +27,20 @@ public:
 
             int digit = s[i] - '0';
 
-            // Step 4: Check overflow
-            if (num > INT_MAX / 10 ||
-                (num == INT_MAX / 10 && digit > INT_MAX % 10)) {
+            num = num * 10 + digit;
 
-                if (sign == 1)
-                    return INT_MAX;
-                else
-                    return INT_MIN;
+            // Step 4: Check overflow
+            if (num * sign > INT_MAX) {
+                return INT_MAX;
             }
 
-            num = num * 10 + digit;
+            if (num * sign < INT_MIN) {
+                return INT_MIN;
+            }
+
             i++;
         }
 
-        return sign * num;
+        return (int)(num * sign);
     }
 };
-
